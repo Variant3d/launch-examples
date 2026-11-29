@@ -6,11 +6,11 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="./style.css">
     
     <!-- IMPORTANT: PLACE YOUR SDK SCRIPT TAG BELOW IF FORKING  -->
     
-    <script src="https://launchar.app/sdk/v1?key=PgCkcRz0dyNiU3cWrOBw3PIB7cFYnuu8&redirect=true"></script>
+    <script src="https://launchar.app/sdk/v1?key=YOUR_SDK_KEY&amp;redirect=true"></script>
 
 
     <script src="https://aframe.io/releases/1.7.1/aframe.min.js"></script>
@@ -71,11 +71,11 @@
   <body>
 
     <a-scene device-orientation-permission-ui="enabled: false"
-    webxr="requiredFeatures:hit-test,local-floor;referenceSpaceType:local-floor;"
+    webxr="requiredFeatures:local;referenceSpaceType:local;"
     xr-mode-ui="XRMode: ar">
       <a-assets timeout="30000">
         <!-- Model source: NASA -->
-        <a-asset-item id="rover" src="https://cdn.glitch.global/3e1642bd-4578-49d6-890b-eb456e36ef26/marsrover.glb?v=1686714169557" response-type="arraybuffer"></a-asset-item>
+        <a-asset-item id="rover" src="https://assets.science.nasa.gov/content/dam/science/psd/mars/resources/gltf_files/24584_Curiosity_static.glb" response-type="arraybuffer"></a-asset-item>
       </a-assets>
 
       <a-camera position="0 1.2 6"></a-camera>
@@ -115,7 +115,7 @@
       <h1>Variant Launch A-frame Demo</h1>
     
       <p>
-        Model: <a href="https://nasa3d.arc.nasa.gov/detail/curiosity-clean">Curiosity Rover</a> by NASA
+        Model: <a href="https://science.nasa.gov/resource/curiosity-rover-3d-model/">Curiosity Rover</a> by NASA
       
       </p>
       <p>
@@ -135,7 +135,7 @@
       </p>
       
       <p>
-        Powered by <a href="https://aframe.io/blog/aframe-v1.7.0/">A-Frame v1.7.1</a>.
+        Powered by <a href="https://github.com/aframevr/aframe/releases/tag/v1.7.1">A-Frame v1.7.1</a>.
       </p>
     </div>
     <script>

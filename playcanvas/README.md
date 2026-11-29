@@ -1,6 +1,6 @@
 # Variant Launch PlayCanvas example
 
-How to use the Variant Launch SDK with PlayCanvas. Note iOS Launch viewer will only work with a [valid SSL certificate](https://launch.variant3d.com/docs/development-guide)
+How to use the Variant Launch SDK with PlayCanvas. Note iOS Launch viewer will only work with a [valid SSL certificate](https://launch.variant3d.com/docs/testing-on-launch-viewer)
 
 ## Setup
 

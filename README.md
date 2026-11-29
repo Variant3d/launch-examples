@@ -18,11 +18,7 @@ Check out examples for all the major 3D engines. In most cases, after embedding 
 
 ## Aframe
 
-[Live Aframe Example](https://launch-aframe-demo.glitch.me/)
-
-[Edit on Glitch.com](https://glitch.com/edit/#!/launch-aframe-demo)
-
-[Aframe Example README](https://glitch.com/edit/#!/launch-aframe-demo?path=README.md%3A51%3A0)
+[Aframe Example README](aframe/README.md)
 
 ## BabylonJS
 
